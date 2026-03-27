@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Expense Splitter</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+  <div class="theme-switch">
+  <button onclick="setTheme('')">Dark</button>
+  <button onclick="setTheme('light')">Light</button>
+  <button onclick="setTheme('neon')">Neon</button>
+</div>
+    <div class="app">
+      <header class="card header hero">
+        <p class="eyebrow">NEEV AI ASSIGNMENT</p>
+        <h1>Smart Expense Splitter</h1>
+        <p class="subtext">Track shared expenses, balances, and settlements in real time.</p>
+      </header>
+
+      <main class="layout">
+        <div class="column">
+          <section class="card section">
+            <h2>1) Groups</h2>
+            <div class="row">
+              <input id="groupNameInput" type="text" placeholder="Enter group name (e.g., Goa Trip)" />
+              <button id="createGroupBtn">Create Group</button>
+            </div>
+            <div class="row row-select">
+              <label for="groupSelect">Select Group</label>
+              <select id="groupSelect"></select>
+              <button id="deleteGroupBtn" class="danger">Delete Group</button>
+            </div>
+          </section>
+
+          <section class="card section">
+            <h2>2) Members</h2>
+            <div class="row">
+              <input id="memberNameInput" type="text" placeholder="Enter member name" />
+              <button id="addMemberBtn">Add Member</button>
+            </div>
+            <ul id="memberList" class="list"></ul>
+          </section>
+
+          <section class="card section">
+            <h2>3) Add Expense</h2>
+            <div class="grid two">
+              <input id="expenseDescriptionInput" type="text" placeholder="Description (e.g., Dinner)" />
+              <input id="expenseAmountInput" type="number" step="0.01" min="0" placeholder="Amount" />
+            </div>
+            <div class="grid two">
+              <select id="paidBySelect"></select>
+              <select id="splitTypeSelect">
+                <option value="equal">Equal Split</option>
+                <option value="custom">Custom Split</option>
+              </select>
+            </div>
+            <div id="customSplitContainer" class="hidden"></div>
+            <div class="row row-end">
+              <button id="addExpenseBtn">Add Expense</button>
+            </div>
+          </section>
+        </div>
+
+        <div class="column">
+          <section class="card section">
+            <h2>Expenses</h2>
+            <ul id="expenseList" class="list"></ul>
+          </section>
+
+          <section class="card section">
+            <h2>Balances</h2>
+            <ul id="balanceList" class="list"></ul>
+          </section>
+
+          <section class="card section">
+            <h2>Who Owes Whom</h2>
+            <ul id="settlementList" class="list"></ul>
+          </section>
+        </div>
+      </main>
+
+      <footer class="card status-card">
+        <p id="message" class="message"></p>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
