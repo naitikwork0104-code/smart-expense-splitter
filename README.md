@@ -9,6 +9,10 @@ This project is built using only:
 
 No frameworks or build tools are required.
 
+## Live Demo
+
+- Netlify Deployment: [https://melodic-rabanadas-eb553c.netlify.app/](https://melodic-rabanadas-eb553c.netlify.app/)
+
 ## Live Assignment Scope
 
 Implemented as per assignment requirements:
